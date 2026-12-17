@@ -13,7 +13,7 @@ This selective bibliography situates the Predictive Universe (PU) framework with
 
 ## 2. Prediction, Information, Compression, and Emergence
 
-*Closest PU contact: Sections 2–3 and 5–7; Appendices B–D, N, V, and X.*
+*Closest PU contact: Sections 2–3 and 5–7; Appendices B–D, M, N, P, V, and X.*
 
 * Shannon, C. E. (1948). A mathematical theory of communication. *The Bell System Technical Journal*, *27*(3), 379–423. DOI: 10.1002/j.1538-7305.1948.tb01338.x. *(Entropy, mutual information, and channel-capacity foundations for PU's finite retained-response ledgers.)*
 * Shannon, C. E. (1959). Coding theorems for a discrete source with a fidelity criterion. *IRE National Convention Record*, Part 4, 142–163. *(Rate–distortion context for predictive compression under a declared fidelity criterion.)*
@@ -23,6 +23,10 @@ This selective bibliography situates the Predictive Universe (PU) framework with
 * Amari, S.-I., & Nagaoka, H. (2000). *Methods of Information Geometry* (Translations of Mathematical Monographs, Vol. 191). American Mathematical Society. *(Information-geometric background for Fisher and quantum-information metrics; PU's Bures/QFI identifications remain branch-specific.)*
 * Anderson, P. W. (1972). More is different. *Science*, *177*(4047), 393–396. DOI: 10.1126/science.177.4047.393. *(General emergence context; PU makes stronger claims only where its finite comparison, convergence, and physical-realization gates close.)*
 * Wheeler, J. A. (1990). Information, physics, quantum: The search for links. In W. H. Zurek (Ed.), *Complexity, Entropy, and the Physics of Information* (pp. 3–28). Addison-Wesley. *(“It from bit” context. PU instead uses operationally retained distinctions embedded in predictive processes and does not identify a Shannon bit with a physical ontology by itself.)*
+* Crutchfield, J. P., & Young, K. (1989). Inferring statistical complexity. *Physical Review Letters*, *63*(2), 105–108. DOI: 10.1103/PhysRevLett.63.105. *(Foundational $\epsilon$-machine reconstruction and statistical complexity from observed sequences.)*
+* Shalizi, C. R., & Crutchfield, J. P. (2001). Computational mechanics: Pattern and prediction, structure and simplicity. *Journal of Statistical Physics*, *104*(3–4), 817–879. DOI: 10.1023/A:1010388907793. *(Causal-state foundations for retaining only what is needed to predict future observations)*
+* Barnett, N., & Crutchfield, J. P. (2015). Computational mechanics of input–output processes: Structured transformations and the $\epsilon$-transducer. *Journal of Statistical Physics*, *161*(2), 404–451. DOI: 10.1007/s10955-015-1327-5. *(Input–output extension of causal-state theory, relevant to predictive representations that update after each input and observed output)*
+* Bialek, W., Nemenman, I., & Tishby, N. (2001). Predictability, complexity, and learning. *Neural Computation*, *13*(11), 2409–2463. DOI: 10.1162/089976601753195969. *(Predictive information as mutual information between past and future observations, with an analysis of how it scales.)*
 
 ## 3. Self-Reference, Computability, and Limits of Inference
 
@@ -47,6 +51,7 @@ This selective bibliography situates the Predictive Universe (PU) framework with
 * Parrondo, J. M. R., Horowitz, J. M., & Sagawa, T. (2015). Thermodynamics of information. *Nature Physics*, *11*(2), 131–139. DOI: 10.1038/nphys3230. *(Review context for information-to-work and feedback ledgers.)*
 * Reeb, D., & Wolf, M. M. (2014). An improved Landauer principle with finite-size corrections. *New Journal of Physics*, *16*, 103011. DOI: 10.1088/1367-2630/16/10/103011. *(Finite-reservoir corrections relevant to the manuscript's insistence on a specified physical reset implementation.)*
 * Zurek, W. H. (1989). Thermodynamic cost of computation, algorithmic complexity and the information metric. *Nature*, *341*(6238), 119–124. *(A bridge among computation, thermodynamics, and algorithmic information; PU does not infer a physical equality from that conceptual bridge alone.)*
+* Still, S., Sivak, D. A., Bell, A. J., & Crooks, G. E. (2012). Thermodynamics of prediction. *Physical Review Letters*, *109*(12), 120604. DOI: 10.1103/PhysRevLett.109.120604. *(Thermodynamic link between nonpredictive memory and dissipated work in stochastically driven systems)*
 
 ## 5. Quantum Reconstruction, Perspective, and Open-System Dynamics
 
