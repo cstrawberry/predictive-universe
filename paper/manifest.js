@@ -440,7 +440,7 @@ window.PU_PAPER = {
       "label": "Bibliography of Related Ideas",
       "group": "Reading guides & related work",
       "number": "",
-      "hash": "e9ff5acc35179babf6d34105b819a7bc1983e9b1f954d4ed03d79c78be6b41bd"
+      "hash": "a0e03806d842c67c0a519656984e4cb486d30fd02d400f12be4bb3aa6408f0c5"
     },
     {
       "id": "related--lite_framework",
