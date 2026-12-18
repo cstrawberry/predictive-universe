@@ -2,15 +2,13 @@
 
 **[Read the paper and explore the visualizations online](https://cstrawberry.github.io/predictive-universe/)**.
 
-The Predictive Universe (PU) framework explores how quantum behavior, spacetime, and thermodynamics may arise from finite predictive systems constrained by self-reference and resources. It has been public since [May 11, 2025](https://github.com/cstrawberry/predictive-universe/tree/0ce9fd12a14451d11629797c291a9e8d0e15f886/docs/paper) and remains under active development. The framework is part of Universe 00110000, an artistic world-building project.
+The Predictive Universe (PU) framework explores how quantum behavior, spacetime, and thermodynamics may arise from finite predictive systems constrained by self-reference and resources. It has been public since [May 11, 2025](https://github.com/cstrawberry/predictive-universe/tree/0ce9fd12a14451d11629797c291a9e8d0e15f886/docs/paper) and remains under active development (see [docs/paper](docs/paper/)). The framework is part of Universe 00110000, an artistic world-building project.
 
 To explore locally, download and extract this repository, keep its folders together, and open [index.html](index.html) in any modern browser. The paper and visualizations both work offline with no dependencies.
 
 Online or locally, read the paper in the **Paper** tab or explore its concepts in **Visualizations**.
 
 Use **Contents** or **Search** to navigate the paper. In the visualizations, select a scene and click **Explain** to read about it.
-
-The manuscript and appendices are also available in [docs/paper](docs/paper/). 
 
 ## Pure S Universality
 
